@@ -1,0 +1,91 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Блющ лаб.14 прим.1", "Блющ лаб.14 прим.1\Блющ лаб.14 прим.1.vcxproj", "{8298027E-4B98-419D-AFCD-A27C5D2A69AA}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Блющ лаб.14 прим.2_1", "..\Блющ лаб.14 прим.2_1\Блющ лаб.14 прим.2_1.vcxproj", "{AEE6C6CF-C115-4BDD-9EAC-D18FDA3E081F}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Блющ лаб.14 прим.2_2", "..\Блющ лаб.14 прим.2_2\Блющ лаб.14 прим.2_2.vcxproj", "{EF59737B-AE87-44B0-945C-DFFED6CFB1FB}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Блющ лаб.14 прим.3", "..\Блющ лаб.14 прим.3\Блющ лаб.14 прим.3.vcxproj", "{97A6B9CA-12EE-4BAE-AE23-01F2EFDD843D}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Блющ лаб.14 упр.1", "..\Блющ лаб.14 упр.1\Блющ лаб.14 упр.1.vcxproj", "{292964F6-F3FB-4152-9EA8-607B2425615B}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Блющ лаб.14 упр.2", "..\Блющ лаб.14 упр.2\Блющ лаб.14 упр.2.vcxproj", "{D3117015-A863-4055-A59F-9BEE4D26974F}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Блющ лаб.14 доп.1", "..\Блющ лаб.14 доп.1\Блющ лаб.14 доп.1.vcxproj", "{FDFFD530-8FDA-4FDD-9772-25637531A2CD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8298027E-4B98-419D-AFCD-A27C5D2A69AA}.Debug|x64.ActiveCfg = Debug|x64
+		{8298027E-4B98-419D-AFCD-A27C5D2A69AA}.Debug|x64.Build.0 = Debug|x64
+		{8298027E-4B98-419D-AFCD-A27C5D2A69AA}.Debug|x86.ActiveCfg = Debug|Win32
+		{8298027E-4B98-419D-AFCD-A27C5D2A69AA}.Debug|x86.Build.0 = Debug|Win32
+		{8298027E-4B98-419D-AFCD-A27C5D2A69AA}.Release|x64.ActiveCfg = Release|x64
+		{8298027E-4B98-419D-AFCD-A27C5D2A69AA}.Release|x64.Build.0 = Release|x64
+		{8298027E-4B98-419D-AFCD-A27C5D2A69AA}.Release|x86.ActiveCfg = Release|Win32
+		{8298027E-4B98-419D-AFCD-A27C5D2A69AA}.Release|x86.Build.0 = Release|Win32
+		{AEE6C6CF-C115-4BDD-9EAC-D18FDA3E081F}.Debug|x64.ActiveCfg = Debug|x64
+		{AEE6C6CF-C115-4BDD-9EAC-D18FDA3E081F}.Debug|x64.Build.0 = Debug|x64
+		{AEE6C6CF-C115-4BDD-9EAC-D18FDA3E081F}.Debug|x86.ActiveCfg = Debug|Win32
+		{AEE6C6CF-C115-4BDD-9EAC-D18FDA3E081F}.Debug|x86.Build.0 = Debug|Win32
+		{AEE6C6CF-C115-4BDD-9EAC-D18FDA3E081F}.Release|x64.ActiveCfg = Release|x64
+		{AEE6C6CF-C115-4BDD-9EAC-D18FDA3E081F}.Release|x64.Build.0 = Release|x64
+		{AEE6C6CF-C115-4BDD-9EAC-D18FDA3E081F}.Release|x86.ActiveCfg = Release|Win32
+		{AEE6C6CF-C115-4BDD-9EAC-D18FDA3E081F}.Release|x86.Build.0 = Release|Win32
+		{EF59737B-AE87-44B0-945C-DFFED6CFB1FB}.Debug|x64.ActiveCfg = Debug|x64
+		{EF59737B-AE87-44B0-945C-DFFED6CFB1FB}.Debug|x64.Build.0 = Debug|x64
+		{EF59737B-AE87-44B0-945C-DFFED6CFB1FB}.Debug|x86.ActiveCfg = Debug|Win32
+		{EF59737B-AE87-44B0-945C-DFFED6CFB1FB}.Debug|x86.Build.0 = Debug|Win32
+		{EF59737B-AE87-44B0-945C-DFFED6CFB1FB}.Release|x64.ActiveCfg = Release|x64
+		{EF59737B-AE87-44B0-945C-DFFED6CFB1FB}.Release|x64.Build.0 = Release|x64
+		{EF59737B-AE87-44B0-945C-DFFED6CFB1FB}.Release|x86.ActiveCfg = Release|Win32
+		{EF59737B-AE87-44B0-945C-DFFED6CFB1FB}.Release|x86.Build.0 = Release|Win32
+		{97A6B9CA-12EE-4BAE-AE23-01F2EFDD843D}.Debug|x64.ActiveCfg = Debug|x64
+		{97A6B9CA-12EE-4BAE-AE23-01F2EFDD843D}.Debug|x64.Build.0 = Debug|x64
+		{97A6B9CA-12EE-4BAE-AE23-01F2EFDD843D}.Debug|x86.ActiveCfg = Debug|Win32
+		{97A6B9CA-12EE-4BAE-AE23-01F2EFDD843D}.Debug|x86.Build.0 = Debug|Win32
+		{97A6B9CA-12EE-4BAE-AE23-01F2EFDD843D}.Release|x64.ActiveCfg = Release|x64
+		{97A6B9CA-12EE-4BAE-AE23-01F2EFDD843D}.Release|x64.Build.0 = Release|x64
+		{97A6B9CA-12EE-4BAE-AE23-01F2EFDD843D}.Release|x86.ActiveCfg = Release|Win32
+		{97A6B9CA-12EE-4BAE-AE23-01F2EFDD843D}.Release|x86.Build.0 = Release|Win32
+		{292964F6-F3FB-4152-9EA8-607B2425615B}.Debug|x64.ActiveCfg = Debug|x64
+		{292964F6-F3FB-4152-9EA8-607B2425615B}.Debug|x64.Build.0 = Debug|x64
+		{292964F6-F3FB-4152-9EA8-607B2425615B}.Debug|x86.ActiveCfg = Debug|Win32
+		{292964F6-F3FB-4152-9EA8-607B2425615B}.Debug|x86.Build.0 = Debug|Win32
+		{292964F6-F3FB-4152-9EA8-607B2425615B}.Release|x64.ActiveCfg = Release|x64
+		{292964F6-F3FB-4152-9EA8-607B2425615B}.Release|x64.Build.0 = Release|x64
+		{292964F6-F3FB-4152-9EA8-607B2425615B}.Release|x86.ActiveCfg = Release|Win32
+		{292964F6-F3FB-4152-9EA8-607B2425615B}.Release|x86.Build.0 = Release|Win32
+		{D3117015-A863-4055-A59F-9BEE4D26974F}.Debug|x64.ActiveCfg = Debug|x64
+		{D3117015-A863-4055-A59F-9BEE4D26974F}.Debug|x64.Build.0 = Debug|x64
+		{D3117015-A863-4055-A59F-9BEE4D26974F}.Debug|x86.ActiveCfg = Debug|Win32
+		{D3117015-A863-4055-A59F-9BEE4D26974F}.Debug|x86.Build.0 = Debug|Win32
+		{D3117015-A863-4055-A59F-9BEE4D26974F}.Release|x64.ActiveCfg = Release|x64
+		{D3117015-A863-4055-A59F-9BEE4D26974F}.Release|x64.Build.0 = Release|x64
+		{D3117015-A863-4055-A59F-9BEE4D26974F}.Release|x86.ActiveCfg = Release|Win32
+		{D3117015-A863-4055-A59F-9BEE4D26974F}.Release|x86.Build.0 = Release|Win32
+		{FDFFD530-8FDA-4FDD-9772-25637531A2CD}.Debug|x64.ActiveCfg = Debug|x64
+		{FDFFD530-8FDA-4FDD-9772-25637531A2CD}.Debug|x64.Build.0 = Debug|x64
+		{FDFFD530-8FDA-4FDD-9772-25637531A2CD}.Debug|x86.ActiveCfg = Debug|Win32
+		{FDFFD530-8FDA-4FDD-9772-25637531A2CD}.Debug|x86.Build.0 = Debug|Win32
+		{FDFFD530-8FDA-4FDD-9772-25637531A2CD}.Release|x64.ActiveCfg = Release|x64
+		{FDFFD530-8FDA-4FDD-9772-25637531A2CD}.Release|x64.Build.0 = Release|x64
+		{FDFFD530-8FDA-4FDD-9772-25637531A2CD}.Release|x86.ActiveCfg = Release|Win32
+		{FDFFD530-8FDA-4FDD-9772-25637531A2CD}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7E55077D-98FD-4216-9757-0C8694FA6087}
+	EndGlobalSection
+EndGlobal

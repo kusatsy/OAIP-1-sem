@@ -1,0 +1,8 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(531,5): warning MSB8028: промежуточный каталог (Release\) содержит файлы, которые используются совместно с другим проектом (Блющ лаб.7 прим.1.vcxproj).  Это может привести к ошибкам очистки и перестроения.
+  прим.1.cpp
+D:\лабы по оаип\лаб 7\Блющ лаб.7 прим.1\Блющ лаб.7 прим.1\прим.1.cpp(2,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  Создание кода
+  Previous IPDB not found, fall back to full compilation.
+  All 4 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Создание кода завершено
+  Блющ лаб.7 прим.1.vcxproj -> D:\лабы по оаип\лаб 7\Блющ лаб.7 прим.1\Release\prim1.exe

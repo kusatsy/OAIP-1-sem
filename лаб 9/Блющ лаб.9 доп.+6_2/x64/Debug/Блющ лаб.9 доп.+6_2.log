@@ -1,0 +1,3 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(531,5): warning MSB8028: промежуточный каталог (x64\Debug\) содержит файлы, которые используются совместно с другим проектом (Блющ лаб.9 доп.+6_2.vcxproj).  Это может привести к ошибкам очистки и перестроения.
+  доп.+5_2.cpp
+  Блющ лаб.9 доп.+6_2.vcxproj -> D:\лабы по оаип\лаб 9\Блющ лаб.9 прим.1\x64\Debug\Блющ лаб.9 доп.+5_2.exe
